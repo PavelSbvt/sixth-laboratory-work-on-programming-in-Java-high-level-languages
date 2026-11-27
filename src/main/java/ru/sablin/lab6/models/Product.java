@@ -98,4 +98,9 @@ public abstract class Product {
      * Абстрактный метод для вывода информации о объекте дочернего класс
      */
     public abstract void showInfo();
+
+    /**
+     * Абстрактный метод для получения текста с описанием состояний объекта
+     */
+    public abstract String getInfoByString();
 }
