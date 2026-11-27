@@ -84,6 +84,9 @@ public class Lenses extends Product{
         this.model = model;
     }
 
+    /**
+     * Метод для вывода информации об оьъективе
+     */
     @Override
     public void showInfo(){
         Rich.simpleLog("Краткая сводка о товаре:");
@@ -94,5 +97,20 @@ public class Lenses extends Product{
         Rich.debugLog("Фокусное расстояние: " + this.getFocalLength());
         Rich.debugLog("Светосила: " + this.getLuminosity());
         Rich.debugLog("Байонет: " + this.getBayonet());
+    }
+
+    /**
+     * метод для получения текста с описанием состояний объекта
+     */
+    @Override
+    public String getInfoByString() {
+        return "Краткая сводка о товаре: \n" +
+                "Категория: " + this.getCategory() + "\n" +
+                "Артикул: " + this.getArt() + "\n" +
+                "Бренд: " + this.getBrand() + "\n" +
+                "Модель: " + this.getModel() + "\n" +
+                "Фокусное расстояние: " + this.getFocalLength() + "\n" +
+                "Светосила: " + this.getLuminosity() + "\n" +
+                "Байонет: " + this.getBayonet();
     }
 }
