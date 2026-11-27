@@ -117,4 +117,17 @@ public class CamerasNikon extends Product{
         Rich.debugLog("Бренд: " + this.getBrand());
         Rich.debugLog("Серийный номер камеры: " + this.getSerialNumber());
     }
+
+    /**
+     * метод для получения текста с описанием состояний объекта
+     */
+    @Override
+    public String getInfoByString(){
+        return "Краткая сводка о товаре: \n" +
+                "Категория: " + this.getCategory() + "\n" +
+                "Артикул: " + this.getArt() + "\n" +
+                "Наименование модели камеры: " + this.getModel() + "\n" +
+                "Бренд: " + this.getBrand() + "\n" +
+                "Серийный номер камеры: " + this.getSerialNumber();
+    }
 }

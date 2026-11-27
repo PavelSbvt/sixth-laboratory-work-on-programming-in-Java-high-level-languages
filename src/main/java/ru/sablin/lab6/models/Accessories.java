@@ -103,6 +103,9 @@ public class Accessories extends Product{
         this.generalCharacteristics = generalCharacteristics;
     }
 
+    /**
+     * Метод для вывода информации об объекте
+     */
     @Override
     public void showInfo(){
         Rich.simpleLog("Краткая сводка о товаре:");
@@ -114,5 +117,21 @@ public class Accessories extends Product{
         Rich.debugLog("Основные характеристики: " + this.getGeneralCharacteristics());
         Rich.debugLog("Материалы: " + this.getMaterial());
         Rich.debugLog("Совместимость: " + this.getCompatibility());
+    }
+
+    /**
+     * метод для получения текста с описанием состояний объекта
+     */
+    @Override
+    public String getInfoByString(){
+        return "Краткая сводка о товаре: \n" +
+                "Категория: " + this.getCategory() + "\n" +
+                "Тип: " + this.getType() + "\n" +
+                "Артикул: " + this.getArt() + "\n" +
+                "Наименование аксессуара: " + this.getAccessoryName() + "\n" +
+                "Бренд: " + this.getBrand() + "\n" +
+                "Основные характеристики: " + this.getGeneralCharacteristics() + "\n"+
+                "Материалы: " + this.getMaterial() + "\n" +
+                "Совместимость: " + this.getCompatibility();
     }
 }
